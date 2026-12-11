@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>4U Learning - Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <h2>4U Learning</h2>
+
+        <div>
+            <a href="index.html">Home</a>
+            <a href="courses.html">Courses</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="login.html">Login</a>
+        </div>
+    </nav>
+</header>
+
+<main class="dashboard-container">
+
+    <section class="dashboard-welcome">
+        <h1>Welcome to Your Dashboard!</h1>
+        <p>Learn, practice and achieve your academic goals.</p>
+    </section>
+
+    <section class="student-profile">
+        <h2>Student Profile</h2>
+        <p><strong>Name:</strong> 4U Student</p>
+        <p><strong>Education:</strong> High School / University</p>
+        <p><strong>Platform:</strong> 4U Learning</p>
+    </section>
+
+    <section class="dashboard-stats">
+
+        <div class="stat-card">
+            <h3>My Courses</h3>
+            <p id="courseCount">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Completed Lessons</h3>
+            <p id="completedLessons">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Learning Progress</h3>
+            <p id="progress">0%</p>
+        </div>
+
+    </section>
+
+    <section class="my-learning">
+
+        <h2>My Selected Course</h2>
+
+        <div class="course-card">
+            <h3 id="selectedCourse">No course selected yet</h3>
+
+            <p id="courseMessage">
+                Visit the courses page and select your first course.
+            </p>
+
+            <a href="courses.html">
+                <button type="button">Explore Courses</button>
+            </a>
+        </div>
+
+    </section>
+
+    <section class="quick-links">
+        <h2>Quick Access</h2>
+
+        <a href="courses.html">Explore Courses</a>
+        <a href="login.html">Login</a>
+        <a href="register.html">Register</a>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 4U Learning. Learn Today, Lead Tomorrow.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
