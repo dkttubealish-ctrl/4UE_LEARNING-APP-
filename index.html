@@ -1,0 +1,444 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="4U Learning - Your educational platform for high school, university and technology learning.">
+
+    <meta name="theme-color" content="#ffffff">
+
+    <title>4U Learning | Intelligence for You</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="#home" class="brand">
+                <span class="brand-logo">4U</span>
+
+                <span class="brand-text">
+                    <strong>4U Learning</strong>
+                    <small>Intelligence for You</small>
+                </span>
+            </a>
+
+            <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <div class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#courses">Courses</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+
+                <a href="login.html" class="nav-login">
+                    Sign In
+                </a>
+
+                <a href="register.html" class="nav-register">
+                    Get Started
+                </a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <main>
+
+        <section class="hero container" id="home">
+
+            <div class="hero-content">
+
+                <span class="eyebrow">
+                    LEARN • CREATE • INNOVATE
+                </span>
+
+                <h1>
+                    Welcome to
+                    <span>4U Learning</span>
+                </h1>
+
+                <p>
+                    Your learning journey starts here.
+                    Explore useful lessons, strengthen your knowledge,
+                    and build skills for your future.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#courses" class="btn btn-light">
+                        Explore Courses →
+                    </a>
+
+                    <a href="register.html" class="btn btn-gold">
+                        Join 4U
+                    </a>
+
+                </div>
+
+                <div class="hero-features">
+                    <span>✓ Quality Learning</span>
+                    <span>✓ Student Focused</span>
+                    <span>✓ Learn Anywhere</span>
+                </div>
+
+            </div>
+
+            <div class="hero-visual">
+
+                <div class="orbit"></div>
+
+                <div class="knowledge-card">
+                    <span class="star">✦</span>
+
+                    <h3>Knowledge</h3>
+
+                    <p>Opens opportunities</p>
+
+                    <span class="card-bottom">
+                        4U LEARNING
+                    </span>
+                </div>
+
+                <div class="floating-icon icon-one">📚</div>
+                <div class="floating-icon icon-two">🎓</div>
+                <div class="floating-icon icon-three">💡</div>
+
+            </div>
+
+        </section>
+
+
+        <!-- LEARNING PROGRAMS -->
+        <section class="programs section container" id="courses">
+
+            <div class="section-heading">
+
+                <span class="eyebrow green">
+                    WHAT YOU CAN LEARN
+                </span>
+
+                <h2>Our Learning Programs</h2>
+
+                <p>
+                    Choose a learning path and take the next step
+                    toward your goals.
+                </p>
+
+            </div>
+
+            <div class="search-box">
+                <input
+                    type="search"
+                    id="courseSearch"
+                    placeholder="Search learning programs..."
+                    aria-label="Search courses">
+                <span>⌕</span>
+            </div>
+
+            <div class="course-grid" id="courseGrid">
+
+                <!-- HIGH SCHOOL -->
+                <article class="course-card" data-search="high school grade 9 10 11 12 mathematics physics chemistry biology english">
+
+                    <div class="course-number number-blue">
+                        01
+                    </div>
+
+                    <div class="course-icon">🎓</div>
+
+                    <h3>High School</h3>
+
+                    <p>
+                        Learn essential subjects and prepare for
+                        your examinations with confidence.
+                    </p>
+
+                    <div class="course-tags">
+                        <span>Grade 9</span>
+                        <span>Grade 10</span>
+                        <span>Grade 11</span>
+                        <span>Grade 12</span>
+                    </div>
+
+                    <a href="register.html" class="learn-link">
+                        Start Learning →
+                    </a>
+
+                </article>
+
+
+                <!-- UNIVERSITY -->
+                <article class="course-card" data-search="university freshman engineering computer science mathematics chemistry physics">
+
+                    <div class="course-number number-green">
+                        02
+                    </div>
+
+                    <div class="course-icon">🏛️</div>
+
+                    <h3>University</h3>
+
+                    <p>
+                        Explore academic learning resources
+                        and study materials to support your studies.
+                    </p>
+
+                    <div class="course-tags">
+                        <span>Freshman</span>
+                        <span>Engineering</span>
+                        <span>Science</span>
+                    </div>
+
+                    <a href="register.html" class="learn-link">
+                        Start Learning →
+                    </a>
+
+                </article>
+
+
+                <!-- TECHNOLOGY -->
+                <article class="course-card" data-search="technology programming web development html css javascript computer digital skills">
+
+                    <div class="course-number number-gold">
+                        03
+                    </div>
+
+                    <div class="course-icon">💻</div>
+
+                    <h3>Technology</h3>
+
+                    <p>
+                        Develop digital and professional skills
+                        for today's changing world.
+                    </p>
+
+                    <div class="course-tags">
+                        <span>Programming</span>
+                        <span>Web Design</span>
+                        <span>Digital Skills</span>
+                    </div>
+
+                    <a href="register.html" class="learn-link">
+                        Start Learning →
+                    </a>
+
+                </article>
+
+
+                <!-- EXAM PREPARATION -->
+                <article class="course-card" data-search="entrance examination university entrance exam preparation euee">
+
+                    <div class="course-number number-purple">
+                        04
+                    </div>
+
+                    <div class="course-icon">📝</div>
+
+                    <h3>Entrance Exam</h3>
+
+                    <p>
+                        Prepare for university entrance examinations
+                        with practice questions and learning resources.
+                    </p>
+
+                    <div class="course-tags">
+                        <span>Practice</span>
+                        <span>Exams</span>
+                    </div>
+
+                    <a href="register.html" class="learn-link">
+                        Start Learning →
+                    </a>
+
+                </article>
+
+
+                <!-- PROFESSIONAL SKILLS -->
+                <article class="course-card" data-search="professional skills career development business communication">
+
+                    <div class="course-number number-gold">
+                        05
+                    </div>
+
+                    <div class="course-icon">🚀</div>
+
+                    <h3>Professional Skills</h3>
+
+                    <p>
+                        Build practical knowledge and skills
+                        for your personal and professional growth.
+                    </p>
+
+                    <div class="course-tags">
+                        <span>Career</span>
+                        <span>Business</span>
+                    </div>
+
+                    <a href="register.html" class="learn-link">
+                        Start Learning →
+                    </a>
+
+                </article>
+
+
+                <!-- LANGUAGE -->
+                <article class="course-card" data-search="language english afaan oromo amharic communication">
+
+                    <div class="course-number number-green">
+                        06
+                    </div>
+
+                    <div class="course-icon">🌍</div>
+
+                    <h3>Languages</h3>
+
+                    <p>
+                        Improve your communication and language
+                        skills for education and everyday life.
+                    </p>
+
+                    <div class="course-tags">
+                        <span>English</span>
+                        <span>Afaan Oromo</span>
+                        <span>Amharic</span>
+                    </div>
+
+                    <a href="register.html" class="learn-link">
+                        Start Learning →
+                    </a>
+
+                </article>
+
+            </div>
+
+            <p class="no-results" id="noResults" hidden>
+                No matching programs found.
+            </p>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+        <section class="about-section container" id="about">
+
+            <div class="about-content">
+
+                <span class="eyebrow green">
+                    ABOUT OUR PLATFORM
+                </span>
+
+                <h2>
+                    Education creates possibilities.
+                </h2>
+
+                <p>
+                    4U Learning is designed to support learners
+                    through quality education.
+
+                    Our goal is to encourage curiosity,
+                    build confidence, and make learning
+                    an inspiring part of everyday life.
+                </p>
+
+                <a href="#home" class="btn btn-primary">
+                    Back to Home
+                </a>
+
+            </div>
+
+            <div class="about-card">
+
+                <span class="about-star">✧</span>
+
+                <h3>
+                    Learn something new every day.
+                </h3>
+
+                <p>
+                    Small steps lead to big achievements.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- CALL TO ACTION -->
+        <section class="cta-section container">
+
+            <h2>Ready to start your journey?</h2>
+
+            <p>
+                Join 4U Learning and take the next step
+                toward your educational goals.
+            </p>
+
+            <div class="cta-buttons">
+
+                <a href="register.html" class="btn btn-gold">
+                    Create Free Account →
+                </a>
+
+                <a href="login.html" class="btn btn-outline">
+                    Sign In
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer" id="contact">
+
+        <div class="footer-content container">
+
+            <div>
+                <h2>4U Learning</h2>
+
+                <p>Intelligence for You</p>
+
+                <p>
+                    Learn • Create • Innovate
+                </p>
+            </div>
+
+            <div class="footer-links">
+
+                <a href="#home">Home</a>
+                <a href="#courses">Courses</a>
+                <a href="#about">About</a>
+                <a href="login.html">Sign In</a>
+                <a href="register.html">Register</a>
+
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © <span id="year"></span> 4U Learning.
+            All rights reserved.
+        </div>
+
+    </footer>
+
+</body>
+</html>
