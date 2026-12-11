@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4U | Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .admin-wrap {
+      max-width: 1200px;
+      margin: auto;
+      padding: 24px 16px;
+    }
+    .admin-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-bottom: 25px;
+    }
+    .admin-header h1 { color: #079bb5; }
+    .admin-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
+      gap: 16px;
+      margin: 25px 0;
+    }
+    .admin-card {
+      background: white;
+      border: 1px solid #e4edf0;
+      border-radius: 14px;
+      padding: 22px;
+      box-shadow: 0 4px 15px #00000008;
+    }
+    .admin-card h3 { color: #52616a; }
+    .admin-number {
+      font-size: 30px;
+      font-weight: bold;
+      color: #079bb5;
+    }
+    .admin-section {
+      background: white;
+      padding: 22px;
+      border-radius: 14px;
+      margin: 20px 0;
+      border: 1px solid #e4edf0;
+    }
+    .admin-actions {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
+      gap: 12px;
+    }
+    .admin-actions a {
+      display: block;
+      padding: 15px;
+      border-radius: 10px;
+      background: #e9faff;
+      color: #087f99;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .admin-btn {
+      padding: 11px 18px;
+      border: none;
+      border-radius: 8px;
+      background: #079bb5;
+      color: white;
+      cursor: pointer;
+    }
+    #adminMessage { color: #52616a; }
+  </style>
+</head>
+
+<body>
+
+<header class="admin-wrap">
+  <div class="admin-header">
+    <div>
+      <h1>4U Learning</h1>
+      <p>Administrator Control Center</p>
+    </div>
+    <button class="admin-btn" id="logoutBtn">Sign Out</button>
+  </div>
+</header>
+
+<main class="admin-wrap">
+
+  <h2>Admin Dashboard</h2>
+  <p>Manage your 4U educational platform.</p>
+
+  <div id="adminMessage">Checking administrator access...</div>
+
+  <div id="adminContent" hidden>
+
+    <section class="admin-grid">
+
+      <div class="admin-card">
+        <h3>Total Students</h3>
+        <div class="admin-number" id="studentCount">0</div>
+      </div>
+
+      <div class="admin-card">
+        <h3>Total Courses</h3>
+        <div class="admin-number" id="courseCount">0</div>
+      </div>
+
+      <div class="admin-card">
+        <h3>Learning Materials</h3>
+        <div class="admin-number" id="materialCount">0</div>
+      </div>
+
+      <div class="admin-card">
+        <h3>Examinations</h3>
+        <div class="admin-number" id="examCount">0</div>
+      </div>
+
+    </section>
+
+    <section class="admin-section">
+      <h2>Course Management</h2>
+      <div class="admin-actions">
+        <a href="courses.html">View Courses</a>
+        <a href="courses.html">Manage Courses</a>
+      </div>
+    </section>
+
+    <section class="admin-section">
+      <h2>Learning Materials</h2>
+      <div class="admin-actions">
+        <a href="#materials">PDF Documents</a>
+        <a href="#materials">Short Notes</a>
+        <a href="#materials">Textbooks</a>
+        <a href="#materials">Educational Videos</a>
+      </div>
+    </section>
+
+    <section class="admin-section" id="materials">
+      <h2>Examination Management</h2>
+      <div class="admin-actions">
+        <a href="#exams">Practice Tests</a>
+        <a href="#exams">Timed Examinations</a>
+      </div>
+    </section>
+
+    <section class="admin-section" id="exams">
+      <h2>Student Management</h2>
+      <div class="admin-actions">
+        <a href="#students">Registered Students</a>
+        <a href="#students">Student Records</a>
+      </div>
+    </section>
+
+    <section class="admin-section" id="students">
+      <h2>Platform Status</h2>
+      <p>4U Learning administrator panel is active.</p>
+      <button class="admin-btn" id="refreshBtn">
+        Refresh Statistics
+      </button>
+    </section>
+
+  </div>
+</main>
+
+<script type="module" src="admin.js"></script>
+</body>
+</html>
