@@ -54,66 +54,11 @@ We believe that education creates opportunities and helps people build a better 
 
 ---
 
-## 🛠️ Technologies Used
 
-- HTML5
-- CSS3
-- JavaScript
-- Firebase (for supported backend features)
-- GitHub Pages
 
----
 
-## 📁 Project Structure
 
-```text
-4u-learning-app/
-│
-├── index.html
-├── style.css
-├── courses.html
-├── courses.js
-├── login.html
-├── register.html
-├── dashboard.html
-├── app.js
-├── script.js
-├── auth.js
-├── firebase.js
-│
-├── images/
-│
-└── README.md
-```
 
-**Note:** Keep all filenames consistent with the actual files in your repository. File names are case-sensitive.
-
----
-
-## ⚙️ How to Run the Website
-
-1. Download or clone this repository.
-2. Open the project folder.
-3. Find `index.html`.
-4. Open it using a web browser.
-5. Explore the 4U Learning website.
-
-Some features may require Firebase configuration.
-
----
-
-## 🌐 GitHub Pages Deployment
-
-To publish the website:
-
-1. Open your GitHub repository.
-2. Go to Settings.
-3. Select Pages.
-4. Choose Deploy from a branch.
-5. Select the `main` branch.
-6. Select `/ (root)`.
-7. Click Save.
-8. Wait for deployment to complete.
 
 ### Website Link
 
