@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>4U Learning - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="login-container">
+
+    <h1>4U Learning</h1>
+    <p>Welcome back! Login to continue learning.</p>
+
+    <form id="loginForm">
+
+        <label for="email">Email Address</label>
+        <input
+            type="email"
+            id="email"
+            placeholder="Enter your email"
+            required
+        >
+
+        <label for="password">Password</label>
+        <input
+            type="password"
+            id="password"
+            placeholder="Enter your password"
+            required
+        >
+
+        <button type="submit" id="loginButton">
+            Sign In
+        </button>
+
+        <p id="loginMessage" role="status"></p>
+
+    </form>
+
+    <p>
+        Don't have an account?
+        <a href="register.html">Create Account</a>
+    </p>
+
+    <a href="index.html">Back to Home</a>
+
+</main>
+
+<script type="module">
+import { loginStudent } from "./auth.js";
+
+const form = document.getElementById("loginForm");
+const message = document.getElementById("loginMessage");
+const button = document.getElementById("loginButton");
+
+form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+
+    const email = document.getElementById("email").value.trim();
+    const password = document.getElementById("password").value;
+
+    button.disabled = true;
+    message.textContent = "Signing in...";
+
+    try {
+        await loginStudent(email, password);
+
+        message.textContent = "Login successful!";
+
+        window.location.href = "student-dashboard.html";
+
+    } catch (error) {
+        console.error(error);
+
+        if (
+            error.code === "auth/invalid-credential" ||
+            error.code === "auth/user-not-found" ||
+            error.code === "auth/wrong-password"
+        ) {
+            message.textContent = "Incorrect email or password.";
+        } else {
+            message.textContent = "Login failed: " + error.message;
+        }
+
+        button.disabled = false;
+    }
+});
+</script>
+
+</body>
+</html>
