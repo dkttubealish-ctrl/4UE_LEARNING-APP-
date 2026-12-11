@@ -41,6 +41,8 @@ export async function loginStudent(email, password) {
     password
   );
 
+  window.location.href = "student-dashboard.html";
+
   return result.user;
 }
 
