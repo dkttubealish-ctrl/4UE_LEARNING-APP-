@@ -301,3 +301,72 @@ a {
         padding: 10px 18px;
     }
 }
+
+
+/* 4U COURSES PAGE */
+
+.courses-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+.courses-hero {
+    text-align: center;
+    padding: 45px 15px;
+    background: #eaf2ff;
+    border-radius: 15px;
+    margin-bottom: 35px;
+}
+
+.courses-hero h1 {
+    color: #174ea6;
+    font-size: 32px;
+}
+
+.course-section {
+    margin-bottom: 45px;
+}
+
+.course-section h2 {
+    color: #174ea6;
+    margin-bottom: 20px;
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.course-card {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.course-card h3 {
+    color: #174ea6;
+}
+
+.course-card button {
+    background: #174ea6;
+    color: white;
+    padding: 11px 18px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    margin-top: 12px;
+}
+
+.course-card button:hover {
+    background: #0b3475;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #174ea6;
+    color: white;
+}
