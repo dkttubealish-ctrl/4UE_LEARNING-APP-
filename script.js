@@ -57,3 +57,10 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
 });
+
+// COURSE SELECTION
+function openCourse(courseName) {
+    alert("Welcome to " + courseName + " learning!");
+
+    localStorage.setItem("selectedCourse", courseName);
+}
