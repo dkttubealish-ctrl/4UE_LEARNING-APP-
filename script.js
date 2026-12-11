@@ -64,3 +64,38 @@ function openCourse(courseName) {
 
     localStorage.setItem("selectedCourse", courseName);
 }
+
+
+
+/* 4U DASHBOARD */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const selectedCourse =
+        localStorage.getItem("selectedCourse");
+
+    const courseElement =
+        document.getElementById("selectedCourse");
+
+    if (selectedCourse && courseElement) {
+        courseElement.textContent = selectedCourse;
+    }
+
+    const message =
+        document.getElementById("courseMessage");
+
+    if (selectedCourse && message) {
+        message.textContent =
+            "You selected " + selectedCourse +
+            ". Your learning journey starts here!";
+    }
+
+    const courseCount =
+        document.getElementById("courseCount");
+
+    if (courseCount) {
+        courseCount.textContent =
+            selectedCourse ? "1" : "0";
+    }
+
+});
