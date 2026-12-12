@@ -54,3 +54,5 @@ if (division) {
     description.textContent = "Please select a valid division.";
     courseList.innerHTML = "";
 }
+<script src="courses.js"></script>
+<script src="division.js"></script>
