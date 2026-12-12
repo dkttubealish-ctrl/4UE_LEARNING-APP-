@@ -1,0 +1,439 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Activate your 4U Learning all-access membership.">
+  <title>Membership | 4U Learning</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f8fb;
+      color: #183044;
+      line-height: 1.6;
+    }
+
+    header {
+      background: white;
+      padding: 18px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e5edf2;
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: bold;
+      color: #0796a8;
+    }
+
+    .logo span {
+      color: #d9a52b;
+    }
+
+    header a {
+      text-decoration: none;
+      color: #087f91;
+      font-weight: bold;
+    }
+
+    .container {
+      max-width: 850px;
+      margin: 35px auto;
+      padding: 20px;
+    }
+
+    .intro {
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    .intro h1 {
+      font-size: 30px;
+      color: #087f91;
+      margin-bottom: 8px;
+    }
+
+    .intro p {
+      color: #647789;
+    }
+
+    .plan, .payment-form, .status-card {
+      background: white;
+      border-radius: 14px;
+      padding: 25px;
+      margin-bottom: 22px;
+      box-shadow: 0 5px 20px rgba(20, 50, 70, 0.06);
+    }
+
+    .plan {
+      border-top: 5px solid #d9a52b;
+    }
+
+    .plan h2 {
+      color: #087f91;
+      margin-bottom: 10px;
+    }
+
+    .plan-price {
+      font-size: 27px;
+      font-weight: bold;
+      margin: 12px 0;
+    }
+
+    .plan ul {
+      padding-left: 22px;
+      margin-top: 12px;
+    }
+
+    .plan li {
+      margin: 7px 0;
+    }
+
+    h2.section-title {
+      margin-bottom: 15px;
+      color: #087f91;
+      font-size: 22px;
+    }
+
+    label {
+      display: block;
+      font-weight: bold;
+      margin: 15px 0 6px;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 13px;
+      border: 1px solid #ccd8df;
+      border-radius: 8px;
+      font-size: 15px;
+      background: white;
+    }
+
+    input:focus, select:focus {
+      outline: 2px solid #0796a8;
+      border-color: transparent;
+    }
+
+    .instructions {
+      background: #f0f9fa;
+      padding: 15px;
+      border-radius: 9px;
+      margin-top: 15px;
+      color: #365565;
+    }
+
+    .instructions p {
+      margin: 5px 0;
+    }
+
+    .notice {
+      background: #fff8e7;
+      border-left: 4px solid #d9a52b;
+      padding: 12px;
+      margin-top: 15px;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+    button {
+      width: 100%;
+      margin-top: 22px;
+      padding: 14px;
+      border: none;
+      border-radius: 8px;
+      background: #078b9d;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+    }
+
+    #message {
+      margin-top: 15px;
+      font-weight: bold;
+      overflow-wrap: anywhere;
+    }
+
+    .status-card {
+      text-align: center;
+    }
+
+    .status-card p {
+      color: #647789;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #71818c;
+      font-size: 13px;
+    }
+
+    @media (max-width: 600px) {
+      .intro h1 {
+        font-size: 25px;
+      }
+
+      .container {
+        margin: 15px auto;
+        padding: 14px;
+      }
+
+      .plan, .payment-form, .status-card {
+        padding: 18px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">4U<span> Learning</span></div>
+  <a href="dashboard.html">Dashboard</a>
+</header>
+
+<main class="container">
+
+  <section class="intro">
+    <h1>4U All-Access Membership</h1>
+    <p>One membership. Six learning divisions. Twelve months of learning.</p>
+  </section>
+
+  <section class="plan">
+    <h2>Annual All-Access Plan</h2>
+    <div class="plan-price">12 Months</div>
+    <p>Get access to all six 4U Learning divisions after your payment is verified.</p>
+
+    <ul>
+      <li>University Courses</li>
+      <li>High School Courses</li>
+      <li>College and TVET Courses</li>
+      <li>Technology and Digital Skills</li>
+      <li>Language Academy</li>
+      <li>Professional Skills</li>
+      <li>PDFs, notes, textbooks and videos</li>
+      <li>Practice tests and timed examinations</li>
+    </ul>
+
+    <div class="notice">
+      Membership lasts 12 months from the verified activation date.
+      Renewal is required after expiry.
+    </div>
+  </section>
+
+  <section class="status-card">
+    <h2 class="section-title">Your Account</h2>
+    <p id="accountStatus">Checking your login...</p>
+    <p id="membershipStatus"></p>
+  </section>
+
+  <section class="payment-form">
+    <h2 class="section-title">Submit Your Payment</h2>
+
+    <p>Choose a payment method and enter the transaction details below.</p>
+
+    <form id="paymentForm">
+
+      <label for="payerName">Payer's Full Name</label>
+      <input
+        type="text"
+        id="payerName"
+        required
+        placeholder="Enter the name used for payment"
+      >
+
+      <label for="paymentMethod">Payment Method</label>
+      <select id="paymentMethod" required>
+        <option value="">Select payment method</option>
+        <option value="Telebirr">Telebirr</option>
+        <option value="CBE Birr">CBE Birr</option>
+        <option value="Bank Transfer">Bank Transfer</option>
+      </select>
+
+      <div class="instructions">
+        <strong>Payment instructions</strong>
+        <p>Telebirr: Payment account details will be provided by 4U administration.</p>
+        <p>CBE Birr: Payment account details will be provided by 4U administration.</p>
+        <p>Bank Transfer: Bank account details will be provided by 4U administration.</p>
+      </div>
+
+      <label for="amountPaid">Amount Paid (ETB)</label>
+      <input
+        type="number"
+        id="amountPaid"
+        min="0.01"
+        step="0.01"
+        required
+        placeholder="Enter the amount you paid"
+      >
+
+      <label for="transactionReference">Transaction Reference / ID</label>
+      <input
+        type="text"
+        id="transactionReference"
+        required
+        placeholder="Enter your transaction reference"
+      >
+
+      <div class="notice">
+        Submitting this form does not activate your membership.
+        The 4U administration team must verify your payment first.
+      </div>
+
+      <button type="submit" id="submitButton" disabled>
+        Submit Payment for Verification
+      </button>
+
+      <p id="message" role="status" aria-live="polite"></p>
+
+    </form>
+  </section>
+
+</main>
+
+<footer>
+  © 2026 4U Learning. Intelligence for You.
+</footer>
+
+<script type="module">
+  import { auth, db } from "./firebase.js";
+
+  import {
+    onAuthStateChanged
+  } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-auth.js";
+
+  import {
+    addDoc,
+    collection,
+    serverTimestamp,
+    query,
+    where,
+    orderBy,
+    limit,
+    getDocs
+  } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore.js";
+
+  const form = document.getElementById("paymentForm");
+  const submitButton = document.getElementById("submitButton");
+  const message = document.getElementById("message");
+  const accountStatus = document.getElementById("accountStatus");
+  const membershipStatus = document.getElementById("membershipStatus");
+
+  let currentUser = null;
+
+  onAuthStateChanged(auth, async (user) => {
+    currentUser = user;
+
+    if (!user) {
+      accountStatus.textContent = "You must sign in before submitting payment.";
+      membershipStatus.textContent = "";
+      submitButton.disabled = true;
+      return;
+    }
+
+    accountStatus.textContent = "Signed in as: " + (user.email || user.uid);
+    submitButton.disabled = false;
+
+    try {
+      const membershipQuery = query(
+        collection(db, "memberships"),
+        where("userId", "==", user.uid),
+        limit(1)
+      );
+
+      const membershipSnapshot = await getDocs(membershipQuery);
+
+      if (!membershipSnapshot.empty) {
+        const membership = membershipSnapshot.docs[0].data();
+
+        if (
+          membership.status === "active" &&
+          membership.paymentStatus === "verified" &&
+          membership.expiryDate &&
+          membership.expiryDate.toDate() > new Date()
+        ) {
+          membershipStatus.textContent = "Membership: Active";
+        } else {
+          membershipStatus.textContent = "Membership: Not active or expired";
+        }
+      } else {
+        membershipStatus.textContent = "Membership: Not activated yet";
+      }
+    } catch (error) {
+      console.error(error);
+      membershipStatus.textContent = "Membership status could not be loaded.";
+    }
+  });
+
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+
+    if (!currentUser) {
+      message.textContent = "Please sign in before submitting payment.";
+      return;
+    }
+
+    const payerName = document.getElementById("payerName").value.trim();
+    const paymentMethod = document.getElementById("paymentMethod").value;
+    const amountPaid = Number(document.getElementById("amountPaid").value);
+    const transactionReference =
+      document.getElementById("transactionReference").value.trim();
+
+    if (!payerName || !paymentMethod || !transactionReference ||
+        !Number.isFinite(amountPaid) || amountPaid <= 0) {
+      message.textContent = "Please complete all fields correctly.";
+      return;
+    }
+
+    submitButton.disabled = true;
+    message.textContent = "Submitting your payment details...";
+
+    try {
+      await addDoc(collection(db, "paymentSubmissions"), {
+        userId: currentUser.uid,
+        email: currentUser.email || "",
+        payerName: payerName,
+        paymentMethod: paymentMethod,
+        amountPaid: amountPaid,
+        currency: "ETB",
+        transactionReference: transactionReference,
+        plan: "all_access",
+        durationMonths: 12,
+        status: "pending",
+        submittedAt: serverTimestamp()
+      });
+
+      message.textContent =
+        "Your payment details were submitted. Please wait for 4U administration to verify your payment.";
+
+      form.reset();
+
+    } catch (error) {
+      console.error(error);
+      message.textContent =
+        "Submission failed. Please check your internet connection and try again.";
+    } finally {
+      submitButton.disabled = !currentUser;
+    }
+  });
+</script>
+
+</body>
+</html>
